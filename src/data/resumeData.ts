@@ -66,7 +66,7 @@ export interface AchievementRecord {
   sourceSection: string;
 }
 
-export const RESUME_PDF_URL = '/assets/aistudio/PUNITHA_a0d455dc.pdf';
+export const RESUME_PDF_URL = `${import.meta.env.BASE_URL}assets/aistudio/PUNITHA_a0d455dc.pdf`;
 
 export const PERSONAL_INFO = {
   name: 'Punitha V',
